@@ -1,0 +1,1 @@
+Welcome to the code repository for the Fisk Cube Satellite Program! In this wiki we will document the installation and implementation of all code written for the Fisk CubeSat Program. It is a large task and this is just the beginning, so let us know if there is anything we are missing. Thanks -Caleb Wheeler (Project Leader and swell dude) 
