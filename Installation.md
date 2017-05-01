@@ -70,7 +70,39 @@ c) In the main settings window area on the right, you will see the entry at the 
 d) Click on the down triagle for the drop down menu and select the (which may have been freshly installed in step 6) C:\Python27\python.exe.
 e) Click the _Apply_ button at the bottom-right of the settings window.  
 
-### Step 8: Installing and updating Python packages using PyCham 
+### Step 8: Installing and updating Python packages using PyCham
+PyCham is a great way to maintain and update additional packages to python. But sometimes this fails. Particularity for the scipy package. If this happen,s you will need to see the additional steps below that have work around for failed package installations.
+
+a) Open _fiskCubesat_ protect in PyCham.
+b) In PyCham, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
+ and select "Project Interpreter". 
+c) In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. If you have been folloeing this guide the the interpreter will be  _C:\Python27\python.exe_  but any Python 2.7 interpreter will do. 
+d) To add a Python 2.7 package, click on the green 'plus' icon on near the upper right of the settings window.
+e) Search for the package you want to install, such as _numpy_, once selected click _install package_.
+f) If you are lucky A green bar will appear that says _Package 'package name' installed successfully. Some packages can be installed through this process but some cannot. If the installation fails for some or all of the packages you need see the additional package installation steps below.
+
+Packages known to install successfully using PyCham:
+numpy
+pyserial
+matplotlib
+distutils2
+
+Packages known to fail when installed using PyCham
+scipy
+
+
+Assume you have installed distutils2 from PyCham's package manager interface.
+
+a) Download openBLAS from [http://www.openblas.net/](http://www.openblas.net/) This install worked for me using the open binary package available for "Windows x86/x86_64"
+
+BLAS Installation
+get http://www.netlib.org/blas/blas.tgz
+gunzip blas.tgz
+tar xf blas.tar
+cd BLAS
+f77 -c -O3 *.f   # compile all of the .f files to produce .o files
+ar rv libblas.a *.o    #  combine the .o files into a library
+su -c "cp libblas.a /usr/local/lib"   # switch to root and install
 
 
 
