@@ -62,7 +62,7 @@ c) Run the Python installer.
 d) Install for all users. Install in _C:\Python27\_. This is the default installation. Window may complain about a program making change to your computer, allow those changes.
 e) Finish the installation
 
-### Step 7: Configureing the Python interpreter in PyCham. 
+### Step 7: Configuring the Python interpreter in PyCham. 
 a) Open _fiskCubesat_ protect in PyCham.
 b) In PyCham, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
  and select "Project Interpreter". 
@@ -85,15 +85,25 @@ Packages known to install successfully using PyCham:
 numpy
 pyserial
 matplotlib
-distutils2
 
-Packages known to fail when installed using PyCham
-scipy
+### Step 9: Installing the scipy package
+Scipy is not an easy package to install. It uses a lot of precompiled c programs to do math really fast, which is a good thing. However, these files need to be compiled for the your computer's CPU architecture so this mean a custom installation. The main issue is the BLAS, a precompiled [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs) algebra toolbox. 
+
+This step assumes you have installed python as outlined in step 6.
+
+a) Download the numpy+mkl and scipy wheel files from http://www.lfd.uci.edu/~gohlke/pythonlibs. 
+b) Use ctl+F to search for the phrase 'Numpy+mkl' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded numpy‑1.12.1+mkl‑cp36‑cp36m‑win_amd64.whl.
+c) Use ctl+F to search for the phrase 'Scipy' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded scipy‑0.19.0‑cp36‑cp36m‑win_amd64.whl.
 
 
-Assume you have installed distutils2 from PyCham's package manager interface.
 
-scipy installation 
+d) open the windows command line, search for the 'cmd' program.
+e) When it opens it says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
+f) change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27'
+g)
+
+
+scipy installation
 Using the ideas from http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found
 
 Install numpy+mkl from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
