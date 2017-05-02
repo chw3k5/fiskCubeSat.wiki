@@ -89,22 +89,27 @@ matplotlib
 ### Step 9: Installing the scipy package
 Scipy is not an easy package to install. It uses a lot of precompiled c programs to do math really fast, which is a good thing. However, these files need to be compiled for the your computer's CPU architecture so this mean a custom installation. The main issue is the BLAS, a precompiled [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs) algebra toolbox. 
 
-This step assumes you have installed python as outlined in step 6.
+This step assumes you have installed python as outlined in step 6. This step uses the ideas from http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found
 
-a) Download the numpy+mkl and scipy wheel files from http://www.lfd.uci.edu/~gohlke/pythonlibs. 
+a) Download the numpy+mkl and scipy wheel files from [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs). 
 b) Use ctl+F to search for the phrase 'Numpy+mkl' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded numpy‑1.12.1+mkl‑cp36‑cp36m‑win_amd64.whl.
-c) Use ctl+F to search for the phrase 'Scipy' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded scipy‑0.19.0‑cp36‑cp36m‑win_amd64.whl.
+c) Use ctl+F to search for the phrase 'Scipy' and click on the link to find those binary files. Download the latest file for the correct bit-ness (see step 1) for your computer, I downloaded scipy‑0.19.0‑cp36‑cp36m‑win_amd64.whl.
+
+d) Download Microsoft Visual Studio Community Edition from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/), and run the program.
+e) Install the Microsoft Visual Studio Community base package, with no other add-ons, for my it was an install size of about 600 MBs.
+f) Download Microsoft C++ compiler for Python 2.7 here [https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266) and run the program. This installation has no options.
 
 
 
-d) open the windows command line, search for the 'cmd' program.
-e) When it opens it says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
-f) change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27'
-g)
+h) Run the windows command prompt (search for the program 'cmd').
+i) When cmd is open it will be a black window with white text that says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
+f) change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27' and the prompt will then read 'C:\Python27\>'
+g) enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands 
+python -m pip install "C:\Users\little pc\Downloads\numpy-1.12.1+mkl-cp36-cp36m-win_amd64.whl"
+and then
+python -m pip install "C:\Users\little pc\Downloads\scipy-0.19.0-cp36-cp36m-win_amd64.whl"
 
 
-scipy installation
-Using the ideas from http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found
 
 Install numpy+mkl from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
