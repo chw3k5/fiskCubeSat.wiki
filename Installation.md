@@ -93,16 +93,13 @@ scipy
 
 Assume you have installed distutils2 from PyCham's package manager interface.
 
-a) Download openBLAS from [http://www.openblas.net/](http://www.openblas.net/) This install worked for me using the open binary package available for "Windows x86/x86_64"
+scipy installation 
+Using the ideas from http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found
 
-BLAS Installation
-get http://www.netlib.org/blas/blas.tgz
-gunzip blas.tgz
-tar xf blas.tar
-cd BLAS
-f77 -c -O3 *.f   # compile all of the .f files to produce .o files
-ar rv libblas.a *.o    #  combine the .o files into a library
-su -c "cp libblas.a /usr/local/lib"   # switch to root and install
+Install numpy+mkl from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+
+Install scipy  from http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
+
 
 
 
