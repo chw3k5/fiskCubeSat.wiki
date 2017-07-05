@@ -115,6 +115,9 @@ Install numpy+mkl from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
 Install scipy  from http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
 
+# Mac (OSX) Installation
+This part is not fleshed out yet. Try to follow the windows installation but when installing scipy and other complex packages, use `homebrew`(http://docs.brew.sh/Homebrew-and-Python.html). 
+
 
 
 
