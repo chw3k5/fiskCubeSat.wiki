@@ -32,24 +32,24 @@ b) Don't forget to confirm you email address at the end of the sign up.
 
 Note: this is the site that hosts the Fisk Cubesat code and this wiki that you are currently reading. 
 
-### Step 4: Download and install PyCham, an interactive development environment (IDE) for Python.
-Download the PyCham Community Edition for your Window' computers' bitness at the following link.  [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows)
+### Step 4: Download and install PyCharm, an interactive development environment (IDE) for Python.
+Download the PyCharm Community Edition for your Window' computers' bitness at the following link.  [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 a) Run the the downloaded program and start the installation.
 b) I selected to create a 64-bit launcher and to make associations with files the end in the suffix _.py_, otherwise I did the default installation.
-c) Finish the installation and run PyCham.
+c) Finish the installation and run PyCharm.
 d) For a fresh install, select _Do not import settings_
 e) Accept the privacy policy.
-f) I like the following settings for PyCham's Keymap and look; **Keymap scheme:** _IntelliJ IDEA Classic_, **IDE theme:** _Darcula_, **Editor colors and fonts:** _Monokai_.
+f) I like the following settings for PyCharm's Keymap and look; **Keymap scheme:** _IntelliJ IDEA Classic_, **IDE theme:** _Darcula_, **Editor colors and fonts:** _Monokai_.
 
 ### Step 5: Getting The Fisk CubeSat code from GitHub.
 
-a) Launch PyCham and select _Check out From Version Control_ and from the drop down menu select _GitHub_.
+a) Launch PyCharm and select _Check out From Version Control_ and from the drop down menu select _GitHub_.
 b) Change **Auth Type:** to password and enter the user name and password that you registered and confirmed in step 3. 
 c) For the **Git Repository ULR** carefully cut-and-paste _https://github.com/chw3k5/fiskCubeSat.git_. The other test boxes should look like **Parent Directory:** _C:\Users\my username\PycharmProjects_, and **Directory Name:** _fiskCubeSat_
 d) Click on _Clone_
 e) Close the tip of the day
-f) In the lower-left of the PyCham Window, click on the small square icon. This pops up short cuts to some of the many development features for PyCham
+f) In the lower-left of the PyCharm Window, click on the small square icon. This pops up short cuts to some of the many development features for PyCharm
 g) In the left side of the window click on _project_ to expand the directory structure of the Fisk CubeSat code repository.
 h) Expand the directory structure by clicking on the clicking on the triangle to the left of _fiskCubeSat_ and select a _.py_ file to open.
 
@@ -62,26 +62,26 @@ c) Run the Python installer.
 d) Install for all users. Install in _C:\Python27\_. This is the default installation. Window may complain about a program making change to your computer, allow those changes.
 e) Finish the installation
 
-### Step 7: Configuring the Python interpreter in PyCham. 
-a) Open _fiskCubesat_ protect in PyCham.
-b) In PyCham, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
+### Step 7: Configuring the Python interpreter in PyCharm. 
+a) Open _fiskCubesat_ protect in PyCharm.
+b) In PyCharm, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
  and select "Project Interpreter". 
 c) In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. 
 d) Click on the down triagle for the drop down menu and select the (which may have been freshly installed in step 6) C:\Python27\python.exe.
 e) Click the _Apply_ button at the bottom-right of the settings window.  
 
-### Step 8: Installing and updating Python packages using PyCham
-PyCham is a great way to maintain and update additional packages to python. But sometimes this fails. Particularity for the scipy package. If this happen,s you will need to see the additional steps below that have work around for failed package installations.
+### Step 8: Installing and updating Python packages using PyCharm
+PyCharm is a great way to maintain and update additional packages to python. But sometimes this fails. Particularity for the scipy package. If this happen,s you will need to see the additional steps below that have work around for failed package installations.
 
-a) Open _fiskCubesat_ protect in PyCham.
-b) In PyCham, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
+a) Open _fiskCubesat_ protect in PyCharm.
+b) In PyCharm, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
  and select "Project Interpreter". 
-c) In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. If you have been folloeing this guide the the interpreter will be  _C:\Python27\python.exe_  but any Python 2.7 interpreter will do. 
+c) In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. If you have been following this guide the the interpreter will be  _C:\Python27\python.exe_  but any Python 2.7 interpreter will do. 
 d) To add a Python 2.7 package, click on the green 'plus' icon on near the upper right of the settings window.
 e) Search for the package you want to install, such as _numpy_, once selected click _install package_.
 f) If you are lucky A green bar will appear that says _Package 'package name' installed successfully. Some packages can be installed through this process but some cannot. If the installation fails for some or all of the packages you need see the additional package installation steps below.
 
-Packages known to install successfully using PyCham:
+Packages known to install successfully using PyCharm:
 numpy
 pyserial
 matplotlib
