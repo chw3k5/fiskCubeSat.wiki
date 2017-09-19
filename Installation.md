@@ -1,4 +1,4 @@
-This installation guide is focused on getting first time users started on the Fisk CubeSat code repository. Advanced users can skip most (or all) of this installation guild. Please make improvements to this guide as issue crop up. 
+This installation guide is focused on getting first time users started on the Fisk CubeSat code repository. Advanced users can skip most (or all) of this installation guild. Please make improvements to this guide as issues are exposed or updates to systems change the optimal path. 
 
 It is always a good idea to back up your commuter before making any major changes. That way you can always start over if something undesirable happens. 
 
@@ -91,7 +91,7 @@ Note: this is the site that hosts the FiskCubeCat code and this wiki that you ar
 
 4.3 Launch PyCham from the applications folder, when asked, your sure you want to open it, hit the "open" button. Proceed to the finishing steps for step 4 below.
 
-### Finishing step for both Mac and windows
+### Finishing steps for both Mac and Windows
 
 4.5 For a fresh install for a new computer, select _Do not import settings_
 
