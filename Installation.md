@@ -1,6 +1,11 @@
-This installation guide is focused on getting first time users started on the Fisk CubeSat code repository. Advanced users can skip most (or all) of this installation guild. Please make improvements to this guide as issues are exposed or updates to systems change the optimal path. 
+## Forward
 
-It is always a good idea to back up your commuter before making any major changes. That way you can always start over if something undesirable happens. 
+This installation guide is focused on getting first time users started on the FiskCubeSat code repository. Advanced users can skip most (or all) of this installation guide. Please make improvements to this guide as issues are exposed or updates to systems change the optimal path of installation. 
+
+It is always a good idea to back up your commuter before making any major changes. That way you can always start over if something undesirable (catastrophic) happens. I do ask you to do some administrate level stuff here, stay brave, and know that you can revert of backup of your computer if things get out of hand. 
+
+## Version History
+This guide was last Modified On September 19, 2017: Mac installation instructions were added based on a fresh install on a new 13-inch 2017 Macbook Air running OSX 10.12.6.
 
 # Supporting Software
 This is a list of programs and internet accounts that I use to work with python seamlessly across many platforms. If you are my student, then this will be how I will send and update code that we write together. This pieces of software, however useful, are not necessary to use Python. 
@@ -139,7 +144,7 @@ This step can be skipped if you already have python 2.7 somewhere on your comput
 
 ### For Mac (tested on OSX 10.12.6)
 
-Let us install the latest version of Python 2.7 on our Mac. These instructions are based on the [Hitchhiker's Guild to Python](http://docs.python-guide.org/en/latest/starting/install/osx/)
+Let us install the latest version of Python 2.7 on our Mac. These instructions are based on the [Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/starting/install/osx/)
 
 6.1 Open up the "Terminal application" type 'terminal' using the application search feature. This will bring up and a good olde fashion command line.  
 
@@ -163,7 +168,7 @@ Let us install the latest version of Python 2.7 on our Mac. These instructions a
 
 6.5 At this point I now have 3 versions of python installed on my computer. The systems version python that can be executed using the command "python" (use "python -V to see the version mine was Python 2.7.10), the version of python 2 I just install that can be executed using the command "python2"  (use "python2 -V to see the version mine was Python 2.7.13), and the version of python 3 I just installed which is executed using the command "python3"  (use "python3 -V to see the version mine was Python 3.6.2). 
 
-**Note: This also installed the packages Setuptools and pip. The pip command for python 2 is "pip2" and the pip command for python 3 is "pip". I did not install a pip that relates to system's python. For installations of other packages that you find outside this guild, the instructions may read something like "pip install scipy" but you will need to interoperate that as "pip2 install scipy" as "pip" alone will refer to the a package manager for the system's version of python. For this reason I choose not to install pip for the system's python, so the the error "-bash: pip: command not found" will remind me that I need to use "pip2" or "pip3" in place of "pip"**
+**Note: This also installed the packages Setuptools and pip. The pip command for python 2 is "pip2" and the pip command for python 3 is "pip". I did not install a pip that relates to system's python. For installations of other packages that you find outside this guide, the instructions may read something like "pip install scipy" but you will need to interoperate that as "pip2 install scipy" as "pip" alone will refer to the a package manager for the system's version of python. For this reason I choose not to install pip for the system's python, so the the error "-bash: pip: command not found" will remind me that I need to use "pip2" or "pip3" in place of "pip"**
 
 ## Step 7: Configuring the Python interpreter in PyCharm. 
 There are a lot of different versions of Python in the world like there are many dialects of english in the United states. The interpreter links what version of python you are using so that PyCham can understand how any code will be executed and make suggestions about whether the syntax of your will lead to successful execution, or whether will fail when it is commanded to run. This is one of the best things about PyCham for me, it tells me when I am making simple but hard to spot mistakes. The interpreter links the version of Python that you will use to run your code with the code that you writing the editor window. 
@@ -180,64 +185,72 @@ There are a lot of different versions of Python in the world like there are many
 
 7.5 Click the _Apply_ button at the bottom-right of the settings window, then hit the _OK_ button. This will kick of some background tasks (indexing) the will take moment to complete. But when they are competed, you should no longer see the warning message about needing to install an interpreter. 
 
-## Step 8: Installing and updating Python packages using PyCharm
-PyCharm is a great way to maintain and update additional packages to python. But sometimes this fails. Particularity for the scipy package. If this happen,s you will need to see the additional steps below that have work around for failed package installations.
 
-a) Open _fiskCubesat_ protect in PyCharm.
-b) In PyCharm, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
+# Package Installation
+
+### For Mac (tested on OSX 10.12.6)
+If you followed all the step above using a mac, then open up the terminal application type enter the following lines to install all the packages you will need. If you need any other packages this is the formula to follow "pip2 install thepackagename". This is the last step for those using a Mac, Windows users need to do two more steps. 
+
+pip2 install pyserial
+pip2 install numpy
+pip2 install matplotlib
+pip2 install scipy
+
+Note: "pip2" replace the command the standard "pip" command for this guide as discussed in the **note in Step 6**.  
+
+## Step 8: Installing and updating Python packages using PyCharm
+PyCharm is a great way to maintain and update additional packages to python. But sometimes this fails. Particularity for the scipy package. If this happens you will need to see the additional steps below that have work around for failed package installations.
+
+### For Windows (tested on Windows 10)
+
+8.1 Open _fiskCubesat_ protect in PyCharm.
+
+8.2 In PyCharm, go to File -> Settings (Or Use Ctl-Alt-S). Then select click the triangle next to _Project: fiskCubeSat_ 
  and select "Project Interpreter". 
-c) In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. If you have been following this guide the the interpreter will be  _C:\Python27\python.exe_  but any Python 2.7 interpreter will do. 
-d) To add a Python 2.7 package, click on the green 'plus' icon on near the upper right of the settings window.
-e) Search for the package you want to install, such as _numpy_, once selected click _install package_.
-f) If you are lucky A green bar will appear that says _Package 'package name' installed successfully. Some packages can be installed through this process but some cannot. If the installation fails for some or all of the packages you need see the additional package installation steps below.
+
+8.3 In the main settings window area on the right, you will see the entry at the top of the window for **Project Interpreter:** with a drop down menu. If you have been following this guide the the interpreter will be  _C:\Python27\python.exe_  but any Python 2.7 interpreter will do. 
+
+8.4 To add a Python 2.7 package, click on the green 'plus' icon on near the upper right of the settings window.
+
+8.5 Search for the package you want to install, such as _numpy_, once selected click _install package_.
+
+8.6 If you are lucky A green bar will appear that says _Package 'package name' installed successfully. Some packages can be installed through this process but some cannot. If the installation fails for some or all of the packages you need see the additional package installation steps below.
 
 Packages known to install successfully using PyCharm:
 numpy
 pyserial
 matplotlib
 
+
 ## Step 9: Installing the scipy package
 Scipy is not an easy package to install. It uses a lot of precompiled c programs to do math really fast, which is a good thing. However, these files need to be compiled for the your computer's CPU architecture so this mean a custom installation. The main issue is the BLAS, a precompiled [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs) algebra toolbox. 
 
-This step assumes you have installed python as outlined in step 6. This step uses the ideas from http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found
+This step assumes you have installed python as outlined in step 6. This step uses the ideas from [http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found](http://stackoverflow.com/questions/28190534/windows-scipy-install-no-lapack-blas-resources-found)
 
-a) Download the numpy+mkl and scipy wheel files from [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs). 
+9.1 Download the numpy+mkl and scipy wheel files from [http://www.lfd.uci.edu/~gohlke/pythonlibs](http://www.lfd.uci.edu/~gohlke/pythonlibs). 
 
-b) Use ctl+F to search for the phrase 'Numpy+mkl' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded numpy‑1.12.1+mkl‑cp36‑cp36m‑win_amd64.whl. You should look for the latest versions of the files. 
+9.2 Use ctl+F to search for the phrase 'Numpy+mkl' and click on the link to find those binary files. Download the latest file for the correct bitness (see step 1) for your computer, I downloaded numpy‑1.12.1+mkl‑cp36‑cp36m‑win_amd64.whl. You should look for the latest versions of the files. 
 
-c) Use ctl+F to search for the phrase 'Scipy' and click on the link to find those binary files. Download the latest file for the correct bit-ness (see step 1) for your computer, I downloaded scipy‑0.19.0‑cp36‑cp36m‑win_amd64.whl.
+9.3 Use ctl+F to search for the phrase 'Scipy' and click on the link to find those binary files. Download the latest file for the correct bit-ness (see step 1) for your computer, I downloaded scipy‑0.19.0‑cp36‑cp36m‑win_amd64.whl.
 
-d) Download Microsoft Visual Studio Community Edition from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/), and run the program.
+9.4 Download Microsoft Visual Studio Community Edition from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/), and run the program.
 
-e) Install the Microsoft Visual Studio Community base package, with all c++, .net frameworks, and python add-ons.
+9.5 Install the Microsoft Visual Studio Community base package, with all c++, .net frameworks, and python add-ons.
 
-f) When prompted, make a visual studio's account.
+9.6 When prompted, make a visual studio's account.
 
-g) Download Microsoft C++ compiler for Python 2.7 here [https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266) and run the program. This installation has no options.
+9.7 Download Microsoft C++ compiler for Python 2.7 here [https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266) and run the program. This installation has no options.
 
-h) Run the windows command prompt (search for the program 'cmd').
+9.8 Run the windows command prompt (search for the program 'cmd').
 
-i) When cmd is open it will be a black window with white text that says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
+9.9 When cmd is open it will be a black window with white text that says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
 
-j) change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27' and the prompt will then read 'C:\Python27\>'
+9.10 change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27' and the prompt will then read 'C:\Python27\>'
 
-k) enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands 
+9.11 enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands 
     python -m pip install "C:\Users\little pc\Downloads\numpy-1.12.1+mkl-cp36-cp36m-win_amd64.whl"
 and then
     python -m pip install "C:\Users\little pc\Downloads\scipy-0.19.0-cp36-cp36m-win_amd64.whl"
 
 
-
-
-
-# Mac (OSX) Installation
-This part is not fleshed out yet. Try to follow the windows installation but when installing scipy and other complex packages, use `homebrew`(http://docs.brew.sh/Homebrew-and-Python.html). 
-
-
-
-
-
-
- 
-
-
+You did it! I am so proud of you! Let me know if there are mistakes or things that have changed since I wrote this guide.
