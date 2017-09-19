@@ -6,10 +6,10 @@ It is always a good idea to back up your commuter before making any major change
 ### Step 1: Determine if the computer is a 32-bit or 64-bit system
 
 You first need to check if you computer is running a 32-bit or 64-bit version of windows.
-a) Find window _Settings_ \n
-b) Click on _System Settings_
-c) Click on _About_
-d) Scroll to _System Type_ and there you can find information about the bit-ness of your operating system (OS) and your processor. Mine says "System type   64-bit operating system, x64-based processor"
+1.1 Find window _Settings
+1.2 Click on _System Settings_
+1.3 Click on _About_
+1.4 Scroll to _System Type_ and there you can find information about the bit-ness of your operating system (OS) and your processor. Mine says "System type   64-bit operating system, x64-based processor"
 
 ### Step 2: Download and install GIT, a common version control software.
 
