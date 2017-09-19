@@ -120,6 +120,8 @@ Note: this is the site that hosts the FiskCubeCat code and this wiki that you ar
 
 5.8 Expand the directory structure by clicking on the clicking on the triangle to the left of _fiskCubeSat_ and select a _.py_ file to open.
 
+# Python Installation 
+
 ## Step 6: install Python 2.7 on your computer.
 This step can be skipped if you already have python 2.7 somewhere on your computer. This is the case for most mac computer and unix based systems. However, I recommend installing the latest version of Python on your Mac in addition to the Python that it comes with. 
 
