@@ -1,12 +1,12 @@
 This installation guide is focused on getting first time users started on the Fisk CubeSat code repository. Advanced users can skip most (or all) of this installation guild. Please make improvements to this guide as issue crop up. 
 
-It is always a good idea to back up you commuter before making any major changes. That way you can always start over if something undesirable happens. 
+It is always a good idea to back up your commuter before making any major changes. That way you can always start over if something undesirable happens. 
 
 # Windows 10 install
 ### Step 1: Determine if the computer is a 32-bit or 64-bit system
 
 You first need to check if you computer is running a 32-bit or 64-bit version of windows.
-a) Find window _Settings_
+a) Find window _Settings_ \n
 b) Click on _System Settings_
 c) Click on _About_
 d) Scroll to _System Type_ and there you can find information about the bit-ness of your operating system (OS) and your processor. Mine says "System type   64-bit operating system, x64-based processor"
