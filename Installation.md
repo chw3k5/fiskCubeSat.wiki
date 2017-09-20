@@ -191,10 +191,10 @@ There are a lot of different versions of Python in the world like there are many
 ### For Mac (tested on OSX 10.12.6)
 If you followed all the step above using a mac, then open up the terminal application type enter the following lines to install all the packages you will need. If you need any other packages this is the formula to follow "pip2 install thepackagename". This is the last step for those using a Mac, Windows users need to do two more steps. 
 
-pip2 install pyserial
-pip2 install numpy
-pip2 install matplotlib
-pip2 install scipy
+    pip2 install pyserial
+    pip2 install numpy
+    pip2 install matplotlib
+    pip2 install scipy
 
 Note: "pip2" replace the command the standard "pip" command for this guide as discussed in the **note in Step 6**.  
 
