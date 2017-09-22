@@ -247,10 +247,19 @@ This step assumes you have installed python as outlined in step 6. This step use
 
 9.10 change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27' and the prompt will then read 'C:\Python27\>'
 
-9.11 enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands 
-    python -m pip install "C:\Users\little pc\Downloads\numpy-1.12.1+mkl-cp36-cp36m-win_amd64.whl"
+9.11 enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands
+
+    python -m pip install "C:\Users\little pc\Downloads\numpy-1.12.1+mkl-cp27-cp36m-win_amd64.whl"
+
 and then
-    python -m pip install "C:\Users\little pc\Downloads\scipy-0.19.0-cp36-cp36m-win_amd64.whl"
+
+    python -m pip install "C:\Users\little pc\Downloads\scipy-0.19.0-cp27-cp36m-win_amd64.whl"
+
+to be clear the pattern is
+
+    python -m pip install "C:\WhereTheFileIs\TheNameOfTheFileYouDownloaded"
+
+One erro that I have encountered was where windows said "...is not a supported wheel on this platform" the magic to fix this was to use "scipy-0.19.0-cp36-cp27m-win_amd64.whl" instead of "scipy-0.19.0-cp36-cp33m-win_amd64.whl" the difference was the "cp27" this stands for cPython2.7 instead of cp33 for cPython3.3. You need to use the cPython that is the same the python distribution that you are using, in this case it is cp27 for python 2.7.
 
 
 You did it! I am so proud of you! Let me know if there are mistakes or things that have changed since I wrote this guide.
