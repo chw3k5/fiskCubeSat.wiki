@@ -243,9 +243,23 @@ This step assumes you have installed python as outlined in step 6. This step use
 
 9.8 Run the windows command prompt (search for the program 'cmd').
 
-9.9 When cmd is open it will be a black window with white text that says something like 'C:\Users\yourUserName>' type 'cd ../../' to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 'C:\>'
+9.9 When cmd is open it will be a black window with white text that says something like 
 
-9.10 change directory to python 2.7 on my computer that is in C:\Python27\ so I type 'cd Python27' and the prompt will then read 'C:\Python27\>'
+    'C:\Users\yourUserName>' 
+
+then type 
+
+    'cd ../../' 
+
+to get to the part of the C drive where python is installed. Here 'cd' means change directory and '../' means go to parent directory of the current directory, we do that twice to get to 
+
+    'C:\>'
+
+9.10 change directory to python 2.7 on my computer that is in C:\Python27\ so I type 
+
+    'cd Python27' 
+
+and the prompt will then read 'C:\Python27\>'
 
 9.11 enter the command python -m pip install directoryName\filename.whl to install Numpy with mkl and scipy. directoryName will be where you downloaded Numpy+mkl and scipy in parts b) and c) of this step. For me this was the commands
 
